@@ -1,4 +1,4 @@
-import Header from "./assets/Components/header";
+import Header from "./assets/Components/Header";
 import Jobs from "./assets/Components/Jobs";
 import Footer from "./assets/Components/Footer";
 import "./App.css";
